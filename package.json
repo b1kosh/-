@@ -1,0 +1,16 @@
+{
+  "name": "deadshift",
+  "version": "1.0.0",
+  "description": "Zombie Survival Game",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1",
+    "socket.io": "^4.8.4",
+    "three": "^0.160.1"
+  }
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "name": "nagalaki",
+    "salt": "54c7a43757e13d5f5a9b5a3caeda022b",
+    "digest": "2abdd5ab2d0f9d96e09ff393eab0daaeff43844d6a52499cbe05b56e5730071242bec74acd7cf58d88a258ceb90ae0b047b1b1daa8514c9c93b78af1cd5ae690",
+    "admin": true,
+    "blocked": false,
+    "coins": 960,
+    "kills": 31,
+    "games": 1,
+    "wins": 1,
+    "owned": [
+      0
+    ],
+    "skin": 0
+  }
+]
